@@ -59,8 +59,8 @@
     "uglify-js": "3.0.24"
   },
   "scripts": {
-    "build": "npm install && grunt",
-    "start": "grunt watch",
+    "build": "node init && npm install && grunt",
+    "start": "node init && grunt watch",
     "test": "grunt && grunt test:slow",
     "precommit": "grunt lint:newer",
     "commitmsg": "node node_modules/commitplease"
